@@ -11,7 +11,7 @@
 export const whatsapp = '5511960137983'
 
 /** Canal de quem prefere escrever — vive no rodapé, ao pé do CTA. */
-export const email = 'biel.cavalcanti1@hotmail.com'
+export const email = 'bielcx.eth@gmail.com'
 
 /** Monta um link do WhatsApp com a mensagem já digitada na conversa. */
 export const waLink = (message: string) =>
