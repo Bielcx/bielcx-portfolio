@@ -78,9 +78,10 @@ histórico do original:
   `index.html` são um par**, e já houve aqui um `OGimage.png` que nunca foi
   usado porque o nome não batia — o preview colava vazio e nada acusava.
 
-O favicon é o MESMO do portfólio web3 — `web3/app/icon.png`, copiado à mão para
-`public/favicon.png`. São dois repositórios e não há nada os sincronizando:
-trocou lá, copie de novo aqui.
+O favicon é o MESMO gato dos outros dois sites (09/12/2026): `public/favicon-32.png`
+(cabeça inteira, igual a `web3/app/icon.png`) e `public/favicon.png` (180x180, imagem
+inteira, igual a `web3/app/apple-icon.png`). Nada os sincroniza: trocou lá, copie de novo
+aqui. O nome na aba é `BIELCX_WORKS` nos três.
 
 ## Atribuição — REGRA ABSOLUTA
 
